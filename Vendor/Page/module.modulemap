@@ -1,0 +1,4 @@
+module CPage {
+    header "LPPage.h"
+    export *
+}

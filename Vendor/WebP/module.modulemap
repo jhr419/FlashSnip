@@ -1,0 +1,5 @@
+module CWebP {
+    header "webp/encode.h"
+    header "webp/mux.h"
+    export *
+}
