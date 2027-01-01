@@ -1,0 +1,13 @@
+xcuserdata/
+*.xcuserstate
+.DS_Store
+.build/
+DerivedData/
+
+# Personal builds and optional, separately downloaded formula weights
+Vendor/Formula/Models/
+models.zip
+*.dmg
+*.p12
+*.mobileprovision
+.env
